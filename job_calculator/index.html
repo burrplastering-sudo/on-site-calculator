@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Job Calculator</h1>
+
+    <section>
+      <h2>Days (£220/day)</h2>
+      <div id="days-inputs"></div>
+      <button onclick="addDay()">+ Add Day</button>
+      <p>Total Days Cost: £<span id="days-total">0</span></p>
+    </section>
+
+    <section>
+      <h2>Square Meters (£20/m²)</h2>
+      <input type="number" id="sqm" placeholder="Enter m²" oninput="calculate()" />
+      <p>Total M² Cost: £<span id="sqm-total">0</span></p>
+    </section>
+
+    <section>
+      <h2>Labourer (£80/day)</h2>
+      <input type="number" id="labourer-days" placeholder="Enter days" oninput="calculate()" />
+      <p>Total Labourer Cost: £<span id="labourer-total">0</span></p>
+    </section>
+
+    <section>
+      <h2>Materials</h2>
+      <label>Multi-finish (£11/bag):</label>
+      <input type="number" id="multi" oninput="calculate()" /><br/>
+      <label>Bonding (£15/bag):</label>
+      <input type="number" id="bonding" oninput="calculate()" /><br/>
+      <label>Plasterboard (£11/sheet):</label>
+      <input type="number" id="board" oninput="calculate()" /><br/>
+      <label>Angle Beads (£2.50/bead):</label>
+      <input type="number" id="angle" oninput="calculate()" /><br/>
+      <label>Stop Beads (£5/bead):</label>
+      <input type="number" id="stop" oninput="calculate()" /><br/>
+      <p>Total Materials Cost: £<span id="materials-total">0</span></p>
+    </section>
+
+    <section>
+      <h2>Notes</h2>
+      <textarea id="notes" placeholder="Enter notes here..."></textarea>
+    </section>
+
+    <h2>Grand Total: £<span id="grand-total">0</span></h2>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
